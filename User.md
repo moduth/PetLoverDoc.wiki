@@ -78,8 +78,10 @@ openid    | String | openid
 
 名字           | 类型     | 描述
 :------------: | :----: | :---:
-username    | String | 用户名
+zone | String | 区号，默认为86
+username    | String | 手机号码
 password | String | 密码
+code | String | 手机验证码
 
 #### 成功样例
 ```json
